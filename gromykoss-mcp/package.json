@@ -12,6 +12,6 @@
   "type": "module",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.30.0",
-    "agents": "^0.22.0"
+    "agents": "^0.38.1"
   }
 }
