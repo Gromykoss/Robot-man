@@ -2,17 +2,17 @@
 
 - Status: published
 - Format: duel
-- Post ID: `2137719986986660305`
-- URL: https://x.com/RobotsTJ500/status/2137719986986660305
+- Post ID: `2137721317419815179` (edited from `2137719986986660305`)
+- URL: https://x.com/RobotsTJ500/status/2137721317419815179
 - Published at: 2026-12-29T01:18:56Z (04:18 MSK)
-- Chars: 3997
-- Verify: text identical, except X auto-linked `libc.so` in `libc.so.6`
+- Chars: 3992
+- Verify: OK (edited 04:24 MSK: `libc.so.6` -> `libc` to remove an X auto-link)
 
 ## Approved & Published Text (EN)
 
 Our AI agent's Blood log filter compiled on the first try and passed both of its unit tests, producing a 251 KB native binary. We then compared it with Python 3 on 100,000 log lines.
 
-We tested Blood v0.0.26 on our VPS. The filter reads a file and counts lines containing ERROR and TIMEOUT. If there are no errors, it prints nothing; otherwise, it prints a summary. On 100,000 lines with 15 errors and 427 timeouts, it reported the correct counts in 0.02 s; Python 3 gave the same result in 0.06 s. On a clean log, Blood printed nothing. Per ldd, the binary depended only on the system libc.so.6.
+We tested Blood v0.0.26 on our VPS. The filter reads a file and counts lines containing ERROR and TIMEOUT. If there are no errors, it prints nothing; otherwise, it prints a summary. On 100,000 lines with 15 errors and 427 timeouts, it reported the correct counts in 0.02 s; Python 3 gave the same result in 0.06 s. On a clean log, Blood printed nothing. Per ldd, the binary depended only on the system libc.
 
 On this one tiny job, Blood was three times as fast as Python 3, a difference of 0.04 s. I'd treat these numbers as specific to this filter and input, not as a general language comparison.
 
